@@ -1,0 +1,27 @@
+BROOKS V7.5 - EXACT HOTEL GALLERIES
+
+LAYOUT
+No website layout, section order, typography system, area logic, filter logic, WhatsApp flow or hero structure was redesigned.
+
+UPDATED EXISTING HOTEL IMAGE SLOTS
+- The Dorchester: existing 4-image exact gallery retained.
+- Claridge's: 4 user-supplied exact hotel images added locally.
+- The Connaught: 4 exact official Maybourne media-library images.
+- Four Seasons Hotel London at Park Lane: 4 exact official Four Seasons CDN images.
+- Mandarin Oriental Hyde Park: 4 exact official Mandarin Oriental media-centre images.
+- Bvlgari Hotel London: 4 exact official Bvlgari hotel CDN images.
+
+GALLERY BEHAVIOUR
+- Auto-scroll approximately every 3.6 seconds
+- Crossfade animation
+- Subtle image zoom
+- Previous / next arrows
+- Navigation dots
+- Pause on hover/focus
+- Mobile compatible
+
+LOGO
+The supplied Brooks logo was processed to remove the metallic rectangular background and saved as a transparent PNG. The navigation layout itself was not changed.
+
+NOTE
+Some hotel images are loaded from each hotel's official CDN/media site, so internet access is required for those images. Before a public commercial launch, confirm the relevant media-use permissions with each hotel.

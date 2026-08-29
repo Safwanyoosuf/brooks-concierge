@@ -1,0 +1,26 @@
+BROOKS V7.7 — IMAGE-ONLY UPDATE
+
+No layout, section structure, typography, colours, navigation, language switch,
+hotel order, area content, WhatsApp flow, hero media, filters or animation code changed.
+
+Four-image galleries added/updated for:
+- Shangri-La The Shard
+- Rosewood London
+- Corinthia London
+- Raffles London at The OWO
+- The Savoy
+- The Langham, London
+- The Landmark London
+- The Marylebone Hotel
+
+Existing automatic scrolling, crossfade, arrows and dots are reused exactly as before.
+
+Image sources:
+- Shangri-La official Shangri-La media CDN
+- Rosewood official Rosewood image CDN
+- Corinthia official Corinthia gallery
+- Raffles official Raffles/Accor media CDN
+- The Savoy official Savoy/Fairmont image library
+- The Langham official Langham image CDN
+- The Landmark official Landmark website, plus one existing exact exterior image already used in Brooks
+- The Marylebone official Doyle Collection gallery

@@ -1,0 +1,15 @@
+V7.16 — PREMIUM VISUAL REFINEMENT
+
+Requested visual improvements:
+- More luxurious editorial typography
+- Improved legibility and text clarity
+- Refined ivory/champagne/bronze colour system
+- Dark layered luxury gradient navigation
+- Softer gold accents and cleaner button styling
+- Stronger visual depth on cards and hover panels
+- Improved image clarity treatment
+- Brooks logo background removed further and blended into navigation
+
+No content sections were removed.
+No hotel image mappings were changed.
+No hotel order, WhatsApp flow, bilingual logic, or existing gallery animation was changed.

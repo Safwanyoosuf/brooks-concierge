@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f2ea">
+<title>Brooks Concierge | Private London Collection</title>
+<meta name="description" content="Brooks Concierge — private London hotel, transport and concierge enquiries with curated neighbourhoods and hotel recommendations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<div class="utility">
+  <div class="shell utility-inner">
+    <span data-i18n="door">We are the door of London</span>
+    <div class="utility-links">
+      <a href="tel:+447862292256">+44 7862 292256</a>
+      <a href="mailto:info@brooksconcierge.co.uk">info@brooksconcierge.co.uk</a>
+      <a href="https://wa.me/447862292256" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav shell">
+  <a href="#home" class="brand"><img src="assets/brooks-logo.png" alt="Brooks Concierge Services"></a>
+  <nav>
+    <a href="#areas" data-i18n="nav_areas">Areas</a>
+    <a href="#collection" data-i18n="nav_hotels">Hotels</a>
+    <a href="#story" data-i18n="nav_story">Our Story</a>
+    <a href="#services" data-i18n="nav_services">Services</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <button id="langSwitch" class="lang-switch" aria-label="Switch language">
+    <span class="active" data-lang="en">EN</span><span data-lang="ar">العربية</span>
+  </button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="assets/brooks-hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-filter"></div>
+  <div class="shell hero-grid">
+    <div class="hero-copy reveal">
+      <div class="eyebrow" data-i18n="hero_kicker">PRIVATE LONDON CONCIERGE</div>
+      <h1 data-i18n="hero_title">London, personally arranged.</h1>
+      <p data-i18n="hero_copy">A private collection of London hotels, neighbourhoods and concierge services for guests who value discretion, comfort and personal attention.</p>
+      <div class="hero-actions">
+        <a href="#areas" class="btn primary" data-i18n="discover">Discover London</a>
+        <a href="https://wa.me/447862292256" target="_blank" rel="noopener" class="btn ghost" data-i18n="private_rate">Request Private Rate</a>
+      </div>
+      <div class="hero-proof">
+        <div><strong data-i18n="proof1">Private rates</strong><span data-i18n="proof1b">Quoted personally</span></div>
+        <div><strong data-i18n="proof2">Arabic-friendly</strong><span data-i18n="proof2b">Bilingual experience</span></div>
+        <div><strong data-i18n="proof3">London expertise</strong><span data-i18n="proof3b">Area-led recommendations</span></div>
+      </div>
+    </div>
+
+    <div class="enquiry-card reveal delay">
+      <div class="card-kicker" data-i18n="enquiry_kicker">YOUR LONDON STAY</div>
+      <h2 data-i18n="enquiry_title">Tell us where you want to stay.</h2>
+      <div class="search-grid">
+        <label><span data-i18n="area">Area</span>
+          <select id="areaSelect">
+            <option value="knightsbridge">Knightsbridge</option>
+            <option value="mayfair">Mayfair</option>
+            <option value="belgravia">Belgravia</option>
+            <option value="hydepark">Hyde Park / Park Lane</option>
+            <option value="marylebone">Marylebone</option>
+          </select>
+        </label>
+        <label><span data-i18n="checkin">Check in</span><input id="checkin" type="date"></label>
+        <label><span data-i18n="checkout">Check out</span><input id="checkout" type="date"></label>
+        <label><span data-i18n="guests">Guests</span>
+          <select id="guests"><option>2 Adults</option><option>3 Adults</option><option>4 Adults</option><option>2 Adults + 1 Child</option><option>2 Adults + 2 Children</option></select>
+        </label>
+        <label><span data-i18n="rooms">Rooms</span>
+          <select id="rooms"><option>1 Room</option><option>2 Rooms</option><option>3 Rooms</option><option>4 Rooms</option></select>
+        </label>
+      </div>
+      <button id="browseArea" class="enquiry-btn" data-i18n="browse_area">EXPLORE THIS AREA</button>
+      <small data-i18n="enquiry_note">No online checkout. Brooks replies personally with options and a private partner rate.</small>
+    </div>
+  </div>
+</section>
+
+<section class="story section shell" id="story">
+  <div class="story-copy reveal">
+    <div class="eyebrow" data-i18n="story_kicker">THE BROOKS STORY</div>
+    <h2 data-i18n="story_title">More than a booking. A relationship with London.</h2>
+    <p data-i18n="story_p1">Brooks Concierge is built around personal service. The goal is not simply to find a room — it is to understand the guest, the family, the neighbourhood, the pace of the stay and the details that make London feel effortless.</p>
+    <p data-i18n="story_p2">From hotel accommodation and airport transfers to shopping, dining and special requests, Brooks keeps the experience connected through one trusted point of contact.</p>
+    <div class="values">
+      <div><span>01</span><strong data-i18n="v1">Relationships first</strong></div>
+      <div><span>02</span><strong data-i18n="v2">Privacy always</strong></div>
+      <div><span>03</span><strong data-i18n="v3">Personal response</strong></div>
+    </div>
+  </div>
+  <div class="story-image reveal"><img src="assets/concierge-story.jpg" alt=""></div>
+</section>
+
+<section class="area-section section" id="areas">
+  <div class="shell">
+    <div class="section-head reveal">
+      <div><div class="eyebrow" data-i18n="area_kicker">LONDON BY AREA</div><h2 data-i18n="area_title">Choose the neighbourhood before the hotel.</h2></div>
+      <p data-i18n="area_intro">The right area changes the entire London stay — shopping, privacy, park access, family convenience, dining and evening atmosphere.</p>
+    </div>
+
+    <div class="area-tabs reveal" id="areaTabs">
+      <button class="active" data-area="knightsbridge">Knightsbridge</button>
+      <button data-area="mayfair">Mayfair</button>
+      <button data-area="belgravia">Belgravia</button>
+      <button data-area="hydepark">Hyde Park / Park Lane</button>
+      <button data-area="marylebone">Marylebone</button>
+    </div>
+
+    <div class="area-stage reveal">
+      <div class="area-image" id="areaImage"></div>
+      <div class="area-copy">
+        <div class="eyebrow" id="areaKicker"></div>
+        <h3 id="areaName"></h3>
+        <p id="areaStory"></p>
+        <div id="areaHighlights" class="area-highlights"></div>
+        <a href="#areaHotels" class="text-link" data-i18n="see_hotels">See recommended hotels ↓</a>
+      </div>
+    </div>
+
+    <div class="area-hotels-head reveal" id="areaHotels">
+      <div><div class="eyebrow" data-i18n="recommended">RECOMMENDED HOTELS</div><h3 id="areaHotelsTitle"></h3></div>
+      <p data-i18n="recommended_copy">Chosen for location, atmosphere and the type of stay each property suits.</p>
+    </div>
+    <div id="areaHotelGrid" class="area-hotel-grid"></div>
+  </div>
+</section>
+
+<section class="private-collection section shell" id="collection">
+  <div class="section-head reveal">
+    <div><div class="eyebrow" data-i18n="collection_kicker">BROOKS PRIVATE COLLECTION</div><h2 data-i18n="collection_title">Hotels with a story, not just a star rating.</h2></div>
+    <p data-i18n="collection_intro">Explore a broader collection across London. Each hotel is positioned by experience — family, shopping, heritage, privacy, park views or contemporary design.</p>
+  </div>
+
+  <div class="collection-filters reveal">
+    <button class="filter active" data-filter="all" data-i18n="all">All</button>
+    <button class="filter" data-filter="family" data-i18n="family">Family</button>
+    <button class="filter" data-filter="shopping" data-i18n="shopping">Shopping</button>
+    <button class="filter" data-filter="park" data-i18n="park">Park views</button>
+    <button class="filter" data-filter="heritage" data-i18n="heritage">Heritage</button>
+    <button class="filter" data-filter="modern" data-i18n="modern">Modern</button>
+  </div>
+
+  <div id="collectionGrid" class="collection-grid"></div>
+</section>
+
+<section class="service-section section" id="services">
+  <div class="shell">
+    <div class="section-head reveal">
+      <div><div class="eyebrow" data-i18n="services_kicker">ONE CONVERSATION</div><h2 data-i18n="services_title">Hotel, transport and concierge — connected.</h2></div>
+      <p data-i18n="services_intro">The stay does not begin at reception. Brooks can coordinate the journey around the hotel as well.</p>
+    </div>
+    <div class="service-grid">
+      <article class="reveal"><span>01</span><h3 data-i18n="s1">Hotel Accommodation</h3><p data-i18n="s1b">Luxury rooms, suites, connecting arrangements and long stays.</p></article>
+      <article class="reveal"><span>02</span><h3 data-i18n="s2">Private Transport</h3><p data-i18n="s2b">Airport transfers, executive vehicles and chauffeur journeys.</p></article>
+      <article class="reveal"><span>03</span><h3 data-i18n="s3">Personal Concierge</h3><p data-i18n="s3b">Dining, shopping and special requests handled around the stay.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section shell" id="contact">
+  <div class="contact-panel reveal">
+    <div>
+      <div class="eyebrow" data-i18n="contact_kicker">PRIVATE ENQUIRY</div>
+      <h2 data-i18n="contact_title">Tell Brooks how you want London to feel.</h2>
+      <p data-i18n="contact_copy">Share your preferred area, hotel style, dates, guests and any special requirements. Brooks will reply personally with suitable options and the best private partner rate available.</p>
+    </div>
+    <div class="contact-actions">
+      <a href="https://wa.me/447862292256" target="_blank" rel="noopener" class="btn primary">WhatsApp +44 7862 292256</a>
+      <a href="tel:+447862292256" class="btn ghost dark">Call +44 7862 292256</a>
+      <a href="mailto:info@brooksconcierge.co.uk" class="email">info@brooksconcierge.co.uk</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="shell footer-grid">
+    <img src="assets/brooks-logo.png" alt="Brooks Concierge Services">
+    <div><strong data-i18n="footer1">We are the door of London.</strong><p data-i18n="footer2">Hotel accommodation, transport and personal concierge services.</p></div>
+    <div><a href="tel:+447862292256">+44 7862 292256</a><a href="mailto:info@brooksconcierge.co.uk">info@brooksconcierge.co.uk</a></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

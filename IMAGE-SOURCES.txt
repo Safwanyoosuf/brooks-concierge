@@ -1,0 +1,5 @@
+Exact-property image rule: never substitute one hotel for another.
+This build expands the V7 collection to 23 major London luxury hotels.
+Exact exterior images are embedded where a stable reusable/public image URL was verified.
+Remaining cards deliberately show an exact-image slot until a stable official/cleared media asset is supplied.
+Confirm each image's commercial reuse terms before public launch.

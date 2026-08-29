@@ -1,0 +1,13 @@
+V7.21 — HEADER + FOOTER REFINEMENT
+
+Changed only the header/footer presentation:
+- Header and utility strip now run fully edge-to-edge with no left/right shell gaps
+- Logo remains transparent and blended into the header
+- Any site-side Gemini/AI badge selectors are explicitly hidden
+- Footer upgraded to a dark private-club luxury treatment
+- Footer typography uses elegant Cormorant Garamond headings with clean DM Sans contact text
+- Fine champagne-gold divider details and subtle hover movement
+- Laptop, tablet and phone responsive footer/header spacing
+
+All main website sections, hotel content, images, galleries, animations,
+language logic, WhatsApp flow, hero, filters and order remain unchanged.

@@ -1,0 +1,10 @@
+V7.10 PENINSULA IMAGE-ONLY UPDATE
+
+The four user-supplied Peninsula London images were added locally and assigned
+only to The Peninsula London existing hotel gallery.
+
+No other website files, layout, navigation, logo, hero, wording, colours,
+hotel order, language switch, WhatsApp flow, filters or gallery animation
+logic were changed.
+
+The existing automatic scrolling/crossfade/arrows/dots behavior remains.

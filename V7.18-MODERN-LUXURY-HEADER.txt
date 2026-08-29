@@ -1,0 +1,16 @@
+V7.18 — MODERN LUXURY HEADER
+
+Changed only the first-impression/header styling:
+- Replaced the heavy black navbar with a warm ivory/champagne glass navigation
+- Unified the utility strip with the navigation
+- Deep espresso text instead of white-on-black
+- Fine champagne-gold hover/active details
+- Cleaner high-end menu spacing and typography
+- Refined language switch
+- Brooks logo background removed more aggressively
+- Logo now sits directly on the navigation surface
+- Luxury editorial serif hierarchy retained/refined
+
+Everything below the header remains unchanged:
+hotel images, galleries, sections, layout, hover interactions, WhatsApp flow,
+English/Arabic switch logic, hotel order, hero media, filters and content.

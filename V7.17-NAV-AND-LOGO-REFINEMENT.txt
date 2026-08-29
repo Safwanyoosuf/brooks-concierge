@@ -1,0 +1,13 @@
+V7.17 — PROFESSIONAL NAVIGATION + LOGO REFINEMENT
+
+Changed only:
+- Professional espresso/graphite navigation colour
+- Restrained champagne-gold accents
+- Cleaner luxury navigation typography
+- More elegant header controls
+- Brooks logo background removed further and blended into navigation
+- Luxury serif heading treatment and improved text clarity
+
+Everything else remains the same:
+layout, sections, hotel images, hotel order, galleries, hero, filters,
+English/Arabic switch, WhatsApp flow, hover interactions and content.

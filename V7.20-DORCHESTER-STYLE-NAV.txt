@@ -1,0 +1,16 @@
+V7.20 — DORCHESTER-INSPIRED RESPONSIVE NAVIGATION
+
+Updated only the top navigation system:
+- Clean white/ivory two-level luxury treatment inspired by modern five-star hotel sites
+- Fine gold accents and subtle warm shadow
+- Transparent Brooks logo with checkerboard/background removed
+- More architectural spacing and understated premium typography
+- Clear language selector
+- Sticky desktop/laptop navigation
+- Tablet-safe responsive layout
+- Mobile navigation becomes a clean horizontal swipe menu
+- Utility contacts hide on small phones to protect space
+
+Everything else remains unchanged:
+hotel images, galleries, content, hero, area sections, hover animations,
+hotel order, WhatsApp enquiry flow, language logic and all existing website sections.

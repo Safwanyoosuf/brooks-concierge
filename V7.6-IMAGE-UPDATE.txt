@@ -1,0 +1,19 @@
+V7.6 IMAGE-ONLY UPDATE
+
+No layout, wording, hotel order, navigation, colours, typography, language switch,
+WhatsApp enquiry flow, hero, area sections, hotel stories or animation logic changed.
+
+Four-image auto-scrolling galleries added/updated for:
+The Berkeley
+Jumeirah Carlton Tower
+The Emory
+The Lanesborough
+45 Park Lane
+The Goring
+The Hari
+The Peninsula London
+Mandarin Oriental Mayfair
+
+Existing V7.5 galleries remain unchanged.
+
+Images point to the hotels' official web/media infrastructure. Internet access is required.

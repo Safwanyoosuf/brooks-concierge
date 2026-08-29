@@ -1,0 +1,10 @@
+V7.8 IMAGE-ONLY REPAIR
+Requested hotels: The Peninsula London, Mandarin Oriental Mayfair, 45 Park Lane,
+Jumeirah Carlton Tower, The Savoy.
+
+Only hotelGalleries image URLs in app.js were updated.
+No HTML, CSS, layout, navigation, hero, language system, WhatsApp flow,
+hotel ordering, filters, text, or carousel/animation code was changed.
+
+Each requested hotel has four exact-property image slots and uses the existing
+automatic scrolling gallery behavior.

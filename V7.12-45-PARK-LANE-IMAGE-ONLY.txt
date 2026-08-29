@@ -1,0 +1,10 @@
+V7.12 — 45 PARK LANE IMAGE-ONLY UPDATE
+
+The user-supplied 45 Park Lane images were added locally to the existing gallery.
+
+ONLY the 45 Park Lane gallery mapping was changed.
+No HTML, CSS, navigation, Brooks logo, hero, colours, text, hotel order,
+filters, English/Arabic switch, WhatsApp flow, or animation code was changed.
+
+All previous image updates remain intact, including Shangri-La The Shard,
+The Peninsula London, and Mandarin Oriental Mayfair.

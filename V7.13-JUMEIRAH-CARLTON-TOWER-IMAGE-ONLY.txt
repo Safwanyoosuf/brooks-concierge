@@ -1,0 +1,10 @@
+V7.13 — JUMEIRAH CARLTON TOWER IMAGE-ONLY UPDATE
+
+User-supplied Jumeirah Carlton Tower images were added locally and assigned
+only to the existing Jumeirah Carlton Tower gallery.
+
+No HTML, CSS, layout, navigation, Brooks logo, hero, colours, wording,
+hotel order, filters, English/Arabic switch, WhatsApp flow, or carousel
+animation code was changed.
+
+All previous image updates remain intact.

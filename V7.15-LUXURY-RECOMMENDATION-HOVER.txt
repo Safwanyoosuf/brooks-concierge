@@ -1,0 +1,19 @@
+V7.15 — RECOMMENDED HOTELS LUXURY INTERACTION
+
+Only the 'Brooks recommendations in [AREA]' hotel cards received an interaction enhancement.
+
+What it does:
+- Cards reveal elegantly as the section scrolls into view.
+- Hover/focus opens a luxury split preview over the existing cards.
+- Hotel image appears on one side.
+- Hotel name, speciality, story, experience tags and private-rate action appear on the other.
+- Image uses a slow cinematic zoom movement.
+- Fine gold line and content animate into place.
+- Cards on the right expand inward to stay inside the section.
+- English/Arabic direction is supported.
+- Mobile keeps the original card layout and uses a subtle lift instead of hover expansion.
+- Reduced-motion accessibility is respected.
+
+Nothing else in the website was intentionally changed:
+layout, navigation, hero, logo, area section, hotel galleries, WhatsApp flow,
+language switch, filters, colours, existing images and all previous updates remain intact.

@@ -1,0 +1,10 @@
+V7.14 — THE SAVOY IMAGE-ONLY UPDATE
+
+The four user-supplied Savoy images were added locally and assigned only
+to The Savoy's existing gallery.
+
+No HTML, CSS, layout, navigation, Brooks logo, hero, colours, wording,
+hotel order, filters, English/Arabic switch, WhatsApp flow, or carousel
+animation code was changed.
+
+All previous hotel image updates remain intact.

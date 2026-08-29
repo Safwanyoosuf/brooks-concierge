@@ -1,0 +1,15 @@
+V7.11 MANDARIN ORIENTAL MAYFAIR — IMAGE ONLY
+
+Four user-supplied Mandarin Oriental Mayfair images added locally:
+1. Exterior
+2. Bedroom
+3. Suite living area
+4. Swimming pool
+
+ONLY the Mandarin Oriental Mayfair gallery mapping was changed.
+No HTML, CSS, layout, navigation, Brooks logo, hero, colours, wording,
+hotel order, filters, English/Arabic switch, WhatsApp flow, or carousel
+animation code was changed.
+
+All previous local gallery updates, including Shangri-La The Shard and
+The Peninsula London, remain in the website.

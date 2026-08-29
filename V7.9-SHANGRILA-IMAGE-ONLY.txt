@@ -1,0 +1,13 @@
+V7.9 SHANGRI-LA IMAGE-ONLY UPDATE
+
+Only the Shangri-La The Shard gallery image paths were changed.
+
+The four images supplied by the user are now stored locally in assets:
+- shangrila-shard-1.jpg
+- shangrila-shard-2.jpg
+- shangrila-shard-3.jpg
+- shangrila-shard-4.jpg
+
+No HTML, CSS, navigation, logo, hero, language switch, hotel order,
+filters, WhatsApp flow, text, colours, spacing or carousel animation code changed.
+The existing auto-scroll/crossfade/arrows/dots behavior is reused exactly as before.
